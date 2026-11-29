@@ -2,7 +2,7 @@ name: Redraw profile cards
 
 on:
   schedule:
-    - cron: '30 18 * * *' # 00:00 IST every night
+  - cron: '30 18 */3 * *' # 00:00 IST, har 3 din mein
   workflow_dispatch:
   push:
     branches: [main]
